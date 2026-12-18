@@ -51,3 +51,4 @@ Open in your browser:
 - [ ] Automated GitHub-triggered Jenkins build
 - [ ] Ansible deployment automation
 - [ ] AWS deployment
+Day 27 CI testing
