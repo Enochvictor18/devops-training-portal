@@ -32,12 +32,12 @@ docker build -t devops-portal:v2 ./app
 ## Run Docker Container
 
 ```bash
-docker run -d --name devops-portal -p 8087:80 devops-portal:v2
+docker run -d --name devops-portal-readme -p 8088:80 enochv/devops-portal:v2
 ```
 
 Open in your browser:
 
-`http://localhost:8087`
+`http://localhost:8088`
 
 ## Project Progress
 
