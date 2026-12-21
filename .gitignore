@@ -1,2 +1,3 @@
 ansible-deploy/inventory.ini
 *.pem
+ansible-deploy/inventory.ini
